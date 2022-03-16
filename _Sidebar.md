@@ -1,0 +1,12 @@
+- [홈](https://github.com/codestates/FilmStorage/wiki)
+- 팀
+  - [Worklog](https://github.com/codestates/FilmStorage/wiki/WorkLog)
+  - [Team Rule](https://github.com/codestates/FilmStorage/wiki/Team-Rule)
+- 기획
+  - [Requirements]()
+  - [Wireframe]()
+  - [Sitemap](https://github.com/codestates/FilmStorage/wiki/Sitemap)
+  - [FlowChart](https://github.com/codestates/33Plan/wiki/Flow-Chart)
+  - [API Documents]()
+  - [DB schema]()
+  - [Architecture]()
