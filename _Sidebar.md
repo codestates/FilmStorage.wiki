@@ -6,7 +6,7 @@
   - [Requirements]()
   - [Wireframe]()
   - [Sitemap](https://github.com/codestates/FilmStorage/wiki/Sitemap)
-  - [FlowChart](https://github.com/codestates/33Plan/wiki/Flow-Chart)
+  - [FlowChart](https://github.com/codestates/FilmStorage/wiki/Flow-Chart)
   - [API Documents]()
   - [DB schema]()
   - [Architecture]()
