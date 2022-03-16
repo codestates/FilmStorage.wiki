@@ -8,5 +8,5 @@
   - [Sitemap](https://github.com/codestates/FilmStorage/wiki/Sitemap)
   - [FlowChart](https://github.com/codestates/FilmStorage/wiki/Flow-Chart)
   - [API Documents]()
-  - [DB schema]()
-  - [Architecture]()
+  - [DB schema](https://github.com/codestates/FilmStorage/wiki/DB-Schema)
+  - [Architecture](https://github.com/codestates/FilmStorage/wiki/Architecture-Diagram)
