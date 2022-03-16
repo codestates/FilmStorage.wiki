@@ -1,7 +1,6 @@
 # FlowChart
 
 주소: *[FilmStorage Flow Chart](https://miro.com/app/board/uXjVOEiBTA8=/?invite_link_id=332014086662)*
----
 
 ### 개인 회원 Flow
 *(회원가입 / 회원탈퇴 / 로그인 / 회원정보 수정 / 갤러리 작성)*
