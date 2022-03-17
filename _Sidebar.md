@@ -3,7 +3,7 @@
   - [Worklog](https://github.com/codestates/FilmStorage/wiki/WorkLog)
   - [Team Rule](https://github.com/codestates/FilmStorage/wiki/Team-Rule)
 - 기획
-  - [Requirements]()
+  - [Requirements](https://github.com/codestates/FilmStorage/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/FilmStorage/wiki/Wireframe)
   - [Sitemap](https://github.com/codestates/FilmStorage/wiki/Sitemap)
   - [FlowChart](https://github.com/codestates/FilmStorage/wiki/Flow-Chart)
