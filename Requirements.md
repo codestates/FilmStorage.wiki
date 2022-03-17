@@ -5,7 +5,7 @@
 - 필름 갤러리 및 게시판 서비스
 - 통계에 따른 정보 공유 기능
 
-## Bare-Minimum Requirements
+### Bare-Minimum Requirements
 
 <details>
 <summary>Front-End</summary>
@@ -74,7 +74,7 @@
 </div>
 </details>
 
-## Advanced
+### Advanced
 
 - 통계
     - 시각적으로 표현 ⇒ 차트 활용
@@ -82,7 +82,7 @@
     - 사이트 내 가장 많이 사용된 필름
 - 소셜 로그인 구현
 
-## Nightmare
+### Nightmare
 
 - 블랙리스트 구현
 - 실시간 채팅 구현
