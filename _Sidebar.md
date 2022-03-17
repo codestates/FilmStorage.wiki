@@ -4,7 +4,7 @@
   - [Team Rule](https://github.com/codestates/FilmStorage/wiki/Team-Rule)
 - 기획
   - [Requirements]()
-  - [Wireframe]()
+  - [Wireframe](https://github.com/codestates/FilmStorage/wiki/Wireframe)
   - [Sitemap](https://github.com/codestates/FilmStorage/wiki/Sitemap)
   - [FlowChart](https://github.com/codestates/FilmStorage/wiki/Flow-Chart)
   - [API Documents](https://github.com/codestates/FilmStorage/wiki/API-Documents)
