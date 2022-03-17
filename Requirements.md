@@ -5,13 +5,9 @@
 - 필름 갤러리 및 게시판 서비스
 - 통계에 따른 정보 공유 기능
 
-### Bare-Minimum Requirements
+## Bare-Minimum Requirements
 
-<details>
-<summary>Front-End</summary>
-<div markdown="1">  
-     
-<br/>
+#### Front-End
 
 - 메인페이지
     - 이달의 필름(필름 사용 빈도 순)
@@ -41,14 +37,7 @@
     - 비밀번호 일치 여부 체크
     - 약관 작성
 
-</div>
-</details>
-
-<details>
-<summary>Back-End</summary>
-<div markdown="1">      
-
-<br/>
+#### Back-End
 
 - 회원가입 기능 구현
     - 중복 검사 기능
@@ -70,11 +59,7 @@
     - 필요한 정보 클라이언트에 전달
     - 댓글 정보 클라이언트에 전달
 
-
-</div>
-</details>
-
-### Advanced
+## Advanced
 
 - 통계
     - 시각적으로 표현 ⇒ 차트 활용
@@ -82,7 +67,7 @@
     - 사이트 내 가장 많이 사용된 필름
 - 소셜 로그인 구현
 
-### Nightmare
+## Nightmare
 
 - 블랙리스트 구현
 - 실시간 채팅 구현
