@@ -1,19 +1,16 @@
 # FlowChart
 
-주소: *[FilmStorage Flow Chart](https://miro.com/app/board/uXjVOEiBTA8=/?invite_link_id=332014086662)*
+주소: *[FilmStorage Flow Chart](https://miro.com/app/board/uXjVOEiBTA8=/?invite_link_id=944323427094)*
+
+
+### 서비스 플로우
+
+![Film Storage](https://user-images.githubusercontent.com/89354370/159438651-b55ba5d6-5bdf-4919-8e4d-5581df5b87b0.jpg)
+
+---
 
 ### 개인 회원
-*(회원가입 / 회원탈퇴 / 로그인 / 회원정보 수정 / 갤러리 작성)*
+ > *(회원가입 / 회원탈퇴 / 로그인 / 회원정보 수정)*
 
-![개인 회원 Flow](https://user-images.githubusercontent.com/89354370/158524568-77ce81db-b533-43e4-a2c2-b0f8dd6bb471.jpg)
----
-
-### 게시판
-
-![게시판](https://user-images.githubusercontent.com/89354370/158524667-12d1e85e-641f-44c9-ad6e-8e6ef6dc7081.jpg)
----
-
-### 갤러리
-
-![갤러리](https://user-images.githubusercontent.com/89354370/158524674-5b2d812e-6243-47d8-bb21-332cb08fe7c5.jpg)
+![Film Storage (1)](https://user-images.githubusercontent.com/89354370/159438691-63463377-ae4f-4faf-a65d-a990d1e0c92a.jpg)
 
