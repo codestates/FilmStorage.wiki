@@ -1,12 +1,16 @@
 # Wireframe
 
+> 주소: *[FilmStorage Wireframe](https://xd.adobe.com/view/668a14cd-75f1-49ba-8ea1-95dbf3e0e526-33d9/grid)*
+
 ### 메인페이지
 
 <details>
 <summary>메인페이지</summary>
 <div markdown="1">       
 <p align="center">
-<img src="https://user-images.githubusercontent.com/89354370/158720127-30578df0-3dc8-4a77-ba1d-09de030379e6.jpg" alt="main" width=700px height=1500px align="center" />
+
+![image](https://user-images.githubusercontent.com/89354370/159472992-63ad220d-ac88-4238-99c3-29934480ea32.png)
+
 </p>
 </div>
 </details>
@@ -18,7 +22,13 @@
 <div markdown="1">       
 <p align="center">
 
-![10 - Signup](https://user-images.githubusercontent.com/89354370/158721237-17eb930c-4881-4589-88ce-56fc4b4dc378.jpg)
+#### 회원가입
+
+![signup](https://user-images.githubusercontent.com/89354370/159473480-6d57bdcd-4560-44f2-a80b-391b06907e6b.png)
+
+#### 회원가입 약관 클릭 시 모달 표시
+
+![signup2](https://user-images.githubusercontent.com/89354370/159473805-9b3c3b41-dd34-4395-b5aa-9543a8b530f3.png)
 
 </p>
 </div>
@@ -29,29 +39,31 @@
 <div markdown="1">       
 <p align="center">
 
-![9 - Signin](https://user-images.githubusercontent.com/89354370/158722524-1e0fa810-7bb6-4652-8898-9a5e2ef5626d.jpg)
+#### 로그인
+
+![signgin](https://user-images.githubusercontent.com/89354370/159474144-5f1a8c5c-612f-471c-b71c-8b07de00745c.png)
+
+#### 로그인 후 상단 네비게이션 바 변화
+
+![image](https://user-images.githubusercontent.com/89354370/159474367-d50457a9-d513-4f51-b630-79f4b66af281.png)
 
 </p>
 </div>
 </details>
 
-<details>
-<summary>로그인 후 상단 Navigation Bar</summary>
-<div markdown="1">       
-<p align="center">
-
-![11 - Header](https://user-images.githubusercontent.com/89354370/158722680-5ef6fb65-5b0e-418b-b10c-5060ded874f5.jpg)
-
-</p>
-</div>
-</details>
 
 <details>
 <summary>계정 관리 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
-![8 - Setting](https://user-images.githubusercontent.com/89354370/158722769-1ab9e0ea-de79-4460-b60c-b90b85820579.jpg)
+#### 프로필 수정
+
+![image](https://user-images.githubusercontent.com/89354370/159474525-ee9ee0f2-2da6-43ae-b6f3-517ef79244ef.png)
+
+#### 비밀번호 변경
+
+![image](https://user-images.githubusercontent.com/89354370/159474704-a29ee028-150b-4f29-bdcd-d9304ec420ef.png)
 
 </p>
 </div>
