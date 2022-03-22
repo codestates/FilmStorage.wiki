@@ -69,6 +69,17 @@
 </div>
 </details>
 
+<details>
+<summary>마이갤러리 페이지</summary>
+<div markdown="1">       
+<p align="center">
+
+![image](https://user-images.githubusercontent.com/89354370/159479822-27d2f866-3f59-44e3-a3d0-80b9819331f4.png)
+
+</p>
+</div>
+</details>
+
 ### 필름 추천 관련
 
 <details>
@@ -76,6 +87,7 @@
 <div markdown="1">       
 <p align="center">
 
+![image](https://user-images.githubusercontent.com/89354370/159478583-51cf40a5-9a63-452d-9473-9c7d7070afb0.png)
 
 </p>
 </div>
@@ -86,6 +98,7 @@
 <div markdown="1">       
 <p align="center">
 
+![image](https://user-images.githubusercontent.com/89354370/159478638-9eaf6de8-5d68-402a-b04d-886f46f43bd2.png)
 
 </p>
 </div>
@@ -99,7 +112,18 @@
 <div markdown="1">       
 <p align="center">
 
-![image](https://user-images.githubusercontent.com/89354370/159475157-e8f1d08a-f46b-4e25-9f53-75dd15cc245b.png)
+![image](https://user-images.githubusercontent.com/89354370/159478701-0162e56e-0461-4cae-a156-75cca31cdf18.png)
+
+</p>
+</div>
+</details>
+
+<details>
+<summary>필름로그 등록 모달창</summary>
+<div markdown="1">       
+<p align="center">
+
+![image](https://user-images.githubusercontent.com/89354370/159478807-6db59dca-12bc-4d57-9b74-73f0e52e0685.png)
 
 </p>
 </div>
@@ -110,11 +134,34 @@
 <div markdown="1">       
 <p align="center">
 
-![image](https://user-images.githubusercontent.com/89354370/159475283-93a56840-433e-4bae-8ab6-6ad6c2f9bc6e.png)
+![image](https://user-images.githubusercontent.com/89354370/159478728-78a81e91-85c9-4646-8ed7-5a596dee13ee.png)
 
 </p>
 </div>
 </details>
+
+<details>
+<summary>필름로그 수정 모달창</summary>
+<div markdown="1">       
+<p align="center">
+
+![image](https://user-images.githubusercontent.com/89354370/159479056-4b4dea2f-76c9-4f09-87a5-9f32538f3e90.png)
+
+</p>
+</div>
+</details>
+
+<details>
+<summary>필름로그 삭제 요청 시 재확인 모달창</summary>
+<div markdown="1">       
+<p align="center">
+
+![image](https://user-images.githubusercontent.com/89354370/159479146-74479291-2d96-4738-ab03-0d8841eb1111.png)
+
+</p>
+</div>
+</details>
+
 
 ### 필름토크 관련
 
@@ -123,7 +170,7 @@
 <div markdown="1">       
 <p align="center">
 
-![4 - Board](https://user-images.githubusercontent.com/89354370/158723079-c1e26f1d-eeed-43b1-ba8c-5cded51aa057.jpg)
+![image](https://user-images.githubusercontent.com/89354370/159479312-92e9735b-ec49-4b6a-bcb5-ee78219eca09.png)
 
 </p>
 </div>
@@ -134,18 +181,30 @@
 <div markdown="1">       
 <p align="center">
 
-![5 - View](https://user-images.githubusercontent.com/89354370/158723183-e53e45c3-2334-47b9-8af5-d0f8e72499e6.jpg)
+![image](https://user-images.githubusercontent.com/89354370/159479368-345c1914-d2c5-4928-89d4-453c7da0b80f.png)
 
 </p>
 </div>
 </details>
 
 <details>
+<summary>필름토크 삭제 요청 시 재확인 모달창</summary>
+<div markdown="1">       
+<p align="center">
+
+![image](https://user-images.githubusercontent.com/89354370/159479529-598dab7a-bf47-4c01-9964-08e74cbe28e5.png)
+
+</p>
+</div>
+</details>
+
+
+<details>
 <summary>필름토크 작성 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
-![6 - Posting](https://user-images.githubusercontent.com/89354370/158723217-7b0e39d0-ea4b-4804-bbf2-bec199abe416.jpg)
+![image](https://user-images.githubusercontent.com/89354370/159479641-bf518c40-2893-4d55-99e4-a486f255cc18.png)
 
 </p>
 </div>
