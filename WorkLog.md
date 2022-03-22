@@ -75,8 +75,8 @@
     <strong>Back</strong>
     <ul>
       <li>스키마 디자인, MVC 패턴을 통한 Model, Controller 생성</li>
-      <li>API 요청에 따른 응답 작성</li>
-      <li>테스트 추가를 위한 기능 구현</li>
+      <li>프로젝트 배포 관리</li>
+      <li>이메일 인증 기능 구현</li>
       </li>
     </ul>
     </ol>
