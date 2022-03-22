@@ -95,22 +95,10 @@
   <li>
     <strong>Front</strong>
     <ul>
-      <li>와이어 프레임 제작</li>
-      <li>Signin (non-social login)</li>
-      <li>Signup screen</li>
-      <li>Custom component
-        <ul>
-          <li> 표시되는 메세지와 클릭시 실행되는 함수 props 로 받는 컴퍼넌트</li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li>
-    <strong>유저 프로필</strong>
-    <ul>
-      <li>유저 사진, 이메일과 상태 메세지 표시</li>
-      <li>상태 메세지 업데이트 모달</li>
-      <li>유저 프로필 사진 업데이트</li>
+      <li>와이어 프레임/프로토 타입 제작</li>
+      <li>반응형 웹페이지 구현(모바일 버전)</li>
+      <li>메인 페이지 구현</li>
+      <li>오늘의 필름 페이지 구현</li>
     </ul>
   </li>
 </ul>
