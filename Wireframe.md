@@ -69,45 +69,57 @@
 </div>
 </details>
 
-### 갤러리 관련
+### 필름 추천 관련
 
 <details>
-<summary>마이갤러리 페이지</summary>
+<summary>오늘의 필름 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
-![7 - My Gallery](https://user-images.githubusercontent.com/89354370/158722877-db10ed73-e3bc-4de0-a0bc-8db4a989802f.jpg)
 
 </p>
 </div>
 </details>
 
 <details>
-<summary>전체 갤러리 페이지</summary>
+<summary>필름 취향 찾기 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
-![2 - Gallery](https://user-images.githubusercontent.com/89354370/158722960-3ac29acc-f410-497b-8139-d5338ab4419e.jpg)
+
+</p>
+</div>
+</details>
+
+
+### 필름로그 관련
+
+<details>
+<summary>필름로그 페이지</summary>
+<div markdown="1">       
+<p align="center">
+
+![image](https://user-images.githubusercontent.com/89354370/159475157-e8f1d08a-f46b-4e25-9f53-75dd15cc245b.png)
 
 </p>
 </div>
 </details>
 
 <details>
-<summary>갤러리 상세 페이지</summary>
+<summary>필름로그 상세 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
-![3 - Gallery_Detail](https://user-images.githubusercontent.com/89354370/158723013-d39c21a7-d2d4-4f1d-b1aa-6796b3f29cfa.jpg)
+![image](https://user-images.githubusercontent.com/89354370/159475283-93a56840-433e-4bae-8ab6-6ad6c2f9bc6e.png)
 
 </p>
 </div>
 </details>
 
-### 게시판 관련
+### 필름토크 관련
 
 <details>
-<summary>전체 게시판 페이지</summary>
+<summary>필름토크 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
@@ -118,7 +130,7 @@
 </details>
 
 <details>
-<summary>게시판 글 조회 페이지</summary>
+<summary>필름토크 상세 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
@@ -129,7 +141,7 @@
 </details>
 
 <details>
-<summary>게시판 글 작성 페이지</summary>
+<summary>필름토크 작성 페이지</summary>
 <div markdown="1">       
 <p align="center">
 
