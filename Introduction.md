@@ -1,13 +1,13 @@
-<h1> Team Logo </h1>
+## Team Logo
+
 <img src="https://user-images.githubusercontent.com/89354370/157712725-98e40ff7-e3fb-4a9b-8e70-54a93dea751d.png" alt="가로" height=75px width=340px />
 
-# Why Wooga?
+## Why Wooga?
 
-**프로그래밍 언어를 처음 배우는 주니어의 느낌을 표현하기 위해 Wooga를 팀 이름으로 결정지었습니다**
+프로그래밍 언어를 처음 배우는 주니어의 느낌을 표현하기 위해 **Wooga**를 팀 이름으로 결정지었습니다
 
-<h1> Team Member & Task  </h1>
+## Team Member & Task
 토글을 클릭해주세요! 
-<br>
 <br>
 <br>
 <details>
