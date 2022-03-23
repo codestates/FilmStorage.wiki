@@ -1,6 +1,6 @@
 # FlowChart
 
-주소: *[FilmStorage Flow Chart](https://miro.com/app/board/uXjVOEiBTA8=/?invite_link_id=944323427094)*
+> 주소: *[FilmStorage Flow Chart](https://miro.com/app/board/uXjVOEiBTA8=/?invite_link_id=944323427094)*
 
 
 ### 서비스 플로우
