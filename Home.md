@@ -10,8 +10,6 @@
 
 ## 🎞 Description
 
-### **FilmStorage는 필름 정보 공유 플랫폼입니다.**
-
 <br/>
 
 ### 필름 카메라 사용자들을 위한 필름 정보 공유 서비스 Film Storage
