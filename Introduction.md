@@ -24,7 +24,7 @@
     <strong>Basic</strong>
     <ul>
       <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>프로젝트 배포 관리</li>
+      <li>프로젝트 배포 보조</li>
       <li>Github Project Board 관리</li>
       </li>
     </ul>
@@ -32,10 +32,10 @@
 <li>
     <strong>Back</strong>
     <ul>
-      <li>로그인 기능</li>
-      <li>회원가입 기능</li>
-      <li>로그아웃 기능</li>
-      <li>회원정보 수정 기능</li>
+      <li>DB에 이미지 삽입 기능 구현</li>
+      <li>날씨 API에 맞춘 추천 시스템 구현</li>
+      <li>댓글 CRUD</li>
+      <li>필름토크 CRUD</li>
     </ul>
   </li>  
 </ul>
