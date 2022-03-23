@@ -1,6 +1,6 @@
 - [Home](https://github.com/codestates/FilmStorage/wiki)
 - Team Wooga
-  - [Worklog](https://github.com/codestates/FilmStorage/wiki/WorkLog)
+  - [Introduction](https://github.com/codestates/FilmStorage/wiki/WorkLog)
   - [Team Rule](https://github.com/codestates/FilmStorage/wiki/Team-Rule)
 - Project Plan
   - [Requirements](https://github.com/codestates/FilmStorage/wiki/Requirements)
