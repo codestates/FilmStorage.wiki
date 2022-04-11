@@ -1,12 +1,17 @@
 ## Team Logo
+<br/>
 
-![Logo Mockup-wooga](https://user-images.githubusercontent.com/87605663/162762973-db7f0e1c-32b5-4024-93b6-cce4ffa527db.jpg)
+<img src="https://user-images.githubusercontent.com/87605663/162762973-db7f0e1c-32b5-4024-93b6-cce4ffa527db.jpg" width="800px" />
+
+<br/>
 
 ## Why Wooga?
 
+<br/>
 
 프로그래밍 언어를 처음 배우는 주니어의 느낌을 표현하기 위해 **Wooga**를 팀 이름으로 결정지었습니다
 
+<br/>
 
 ## Team Member & Task
 토글을 클릭해주세요! 
