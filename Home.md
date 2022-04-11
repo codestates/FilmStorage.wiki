@@ -4,7 +4,7 @@
 <br/>
 <br/>
 
-![FilmStorage-logo](https://user-images.githubusercontent.com/87605663/159270833-8f5397dc-9f5b-4fab-86a6-b245d08eeaa8.png)
+![FilmStorage-logo](https://user-images.githubusercontent.com/87605663/162744553-50450406-8a6c-4668-bd90-ab93d7491ba4.png)
 
 <br/>
 
