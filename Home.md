@@ -4,9 +4,7 @@
 <br/>
 <br/>
 
-<a href="https://filmstorage.ga">
-![FilmStorage-logo](https://user-images.githubusercontent.com/87605663/162744553-50450406-8a6c-4668-bd90-ab93d7491ba4.png)
-</a>
+![Logo Mockup](https://user-images.githubusercontent.com/87605663/162757860-a9a335bf-7f29-4063-8107-ffae9962ab66.png)
 
 <br/>
 
