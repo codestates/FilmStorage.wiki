@@ -5,7 +5,7 @@
 
 ### 서비스 플로우
 
-![Film Storage](https://user-images.githubusercontent.com/89354370/159438651-b55ba5d6-5bdf-4919-8e4d-5581df5b87b0.jpg)
+![Film Storage](https://user-images.githubusercontent.com/89354370/162754428-be0d849c-376b-4a41-8956-1f81696cf207.jpg)
 
 ---
 
