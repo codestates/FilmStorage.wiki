@@ -1,6 +1,6 @@
 ## Team Logo
 
-<img src="https://user-images.githubusercontent.com/89354370/157712725-98e40ff7-e3fb-4a9b-8e70-54a93dea751d.png" alt="가로" height=75px width=340px />
+![Logo Mockup-wooga](https://user-images.githubusercontent.com/87605663/162762973-db7f0e1c-32b5-4024-93b6-cce4ffa527db.jpg)
 
 ## Why Wooga?
 
