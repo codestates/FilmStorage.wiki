@@ -4,7 +4,7 @@
 <br/>
 <br/>
 
-![Logo Mockup](https://user-images.githubusercontent.com/87605663/162757860-a9a335bf-7f29-4063-8107-ffae9962ab66.png)
+![Logo Mockup](https://user-images.githubusercontent.com/87605663/162758234-0272ac2d-0660-4f0e-a295-cff1480fc9a1.jpg)
 
 <br/>
 
