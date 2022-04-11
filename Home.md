@@ -3,7 +3,7 @@
 
 <br/>
 
-![Logo Mockup](https://user-images.githubusercontent.com/87605663/162758234-0272ac2d-0660-4f0e-a295-cff1480fc9a1.jpg)
+<img src="https://user-images.githubusercontent.com/87605663/162758234-0272ac2d-0660-4f0e-a295-cff1480fc9a1.jpg" width="800px" />
 
 <br/>
 
