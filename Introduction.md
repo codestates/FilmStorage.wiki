@@ -84,13 +84,15 @@
       <li>
     <strong>Back</strong>
     <ul>
-      <li>스키마 디자인, MVC 패턴을 통한 Model, Controller 생성</li>
-      <li>프로젝트 배포 관리</li>
-      <li>이메일 인증 기능 구현</li>
+      <li>Sequelize를 통한 스키마 디자인, MVC 패턴을 통한 Model, Controller 생성</li>
+      <li>AWS를 통한 프로젝트 배포 관리</li>
       <li>로그인 CRUD 기능 구현</li>
+      <li>카카오 소셜 로그인 기능 구현</li>
       <li>소셜 로그인 기능 구현</li>
-      <li>필름로그 CRUD 구현</li>
-      <li>지도 API를 이용한 필름스팟 기능 구현</li>
+      <li>필름토크 CRUD 기능 구현</li>
+      <li>이메일 인증 기능 구현</li>
+      <li>Openweather API를 통해 주말 날씨정보를 불러오는 기능 구현</li>
+      <li>카카오 지도 API를 통해 게시글 정보가 지도에 자동 렌더링되는 기능 구현</li>
       </li>
     </ul>
     </ol>
