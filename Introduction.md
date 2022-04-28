@@ -57,13 +57,14 @@
    <li><span>Contributions</span>
     <ul>
       <li>
-        <strong>Front</strong>
+        <strong>Front-end</strong>
       <ul>
        <li>필름 취향 테스트 기능구현</li>
        <li>필름로그 기능 구현</li>
-           <li>이미지슬라이드를 이용한 Top 3 사진 구현</li>
-           <li>작성모달창 구현(이미지삽입, 지도정보 추가 가능)</li>
-           <li>데이터베이스와 연결 완료</li>
+       <li>이미지슬라이드를 이용한 Top 3 사진 구현</li>
+       <li>작성모달창 구현(이미지삽입, 지도정보 추가 가능)</li>
+       <li>데이터베이스와 연결 완료</li>
+       <li>필름 로그 좋아요 기능 구현</li>
        <li>오늘의 필름 기능구현</li>
        <li>반응형 웹페이지 기능 구현(모바일, 테블릿 버젼)</li>
       </li>
