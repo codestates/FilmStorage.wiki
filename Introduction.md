@@ -22,28 +22,27 @@
 <ul>
 <li><a href=https://github.com/SsankQ><img src=https://img.shields.io/badge/Github-SsankQ-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Back-End</li>
-  <li>Stack: NodeJs, express, MySQL, Sequelize, AWS EC2, AWS RDS, AWS ELB</li>
+  <li>Stack: JavaScript, React, React-Hooks, Axios, NodeJs, express, MySQL, Sequelize, OAuth, Multer, AWS</li>
   <li><span>Contributions</span>
     <ul>
-      <li>
-    <strong>Basic</strong>
-    <ul>
-      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>프로젝트 배포 보조</li>
-      <li>Github Project Board 관리</li>
-      </li>
-    </ul>
-<ul>
-<li>
-    <strong>Back</strong>
-    <ul>
-      <li>DB에 이미지 삽입 기능 구현</li>
-      <li>날씨 API에 맞춘 추천 시스템 구현</li>
-      <li>댓글 CRUD</li>
-      <li>필름토크 CRUD</li>
-    </ul>
-  </li>  
-</ul>
+
+   - Common
+      - Github Project Board 및 Issus, Milestone 관리
+      - User API 문서 작성
+
+   - Client
+      1. 클라이언트 - 서버 간 비동기 API 요청 구현
+      2. State Hooks를 활용한 상태 관리
+      3. 필름로그 카테고리 필터 기능 구현
+      4. Oauth 기반 카카오 소셜 로그인 구현
+
+   - Server
+      - 필름로그 및 댓글 CRUD 구현
+      - 좋아요 기능 구현
+      - 무한스크롤에 따른 필름로그 페이지네이션 구현
+      - 필름토크 전체 리스트 페이지네이션 구현
+      - `Multer`를 활용한 이미지 업로드 구현
+      - Best Film 및 Top 3 Photo 통계 기능 구현
 </details>
 <br>
 <details>
