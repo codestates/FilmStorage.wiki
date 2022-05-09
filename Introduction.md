@@ -21,7 +21,7 @@
 <summary>김현규</summary>
 <ul>
 <li><a href=https://github.com/SsankQ><img src=https://img.shields.io/badge/Github-SsankQ-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Back-End</li>
+  <li>Position: Full-Stack</li>
   <li>Stack: JavaScript, React, React-Hooks, Axios, NodeJs, express, MySQL, Sequelize, OAuth, Multer, AWS</li>
   <li><span>Contributions</span>
     <ul>
